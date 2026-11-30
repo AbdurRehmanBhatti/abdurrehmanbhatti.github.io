@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.awventures.crease",
+      "sha256_cert_fingerprints": [
+        "52:15:50:8E:69:08:F6:7B:2A:17:5E:3C:F3:BA:A0:89:80:67:72:D7:7C:85:7D:06:AA:16:A5:0C:96:FC:90:7B",
+        "F4:E6:42:F6:37:7E:D0:97:ED:C1:2B:60:FE:32:B6:06:98:A1:23:39:8E:DD:C9:A0:16:5F:D0:24:0E:5D:A1:FD",
+        "55:2D:9A:FA:5C:1E:F3:5D:20:24:45:0B:80:13:52:C8:A8:46:35:B6:19:69:0F:00:0B:83:05:45:55:65:A0:6F"
+      ]
+    }
+  }
+]
